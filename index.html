@@ -3,18 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
     <title>My First Site</title>       
 </head>
 <body>
-    <h1 style="background-color: blueviolet; text-align: center;"> Bem vindos ao site fan_justice.</h1>
+    <header class="navbar">
+        <div class="logo"> Bem vindos ao fan_justice</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Sobre Nós</a></li>
+                <li><a href="#">Projetos</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h3 style="background-color: blueviolet; text-align: left; color: white;">.</h3>
     <strong><p>A melhor equipe de todo o mundo.</p></strong>
     <img src="C:\Users\aluno\JoaoVictor3DS\Remulo\ProjetoCliente-Educrat\public\assets\img\home-1\avatars\hq720.jpg"        
         style="width: 400px; border: 3px solid blueviolet;">
     <h1 style="color: blueviolet;"> JUSTICE FTC TEAM</h1>
-    <p style="color:blue; padding-left: 45px;">HOUNSTON NOS ESPERA!!</p>
+    <p style="color:black;"><strong>HOUNSTON NOS ESPERA!!</strong></p>
 
-    <!-- Paragrafo da aula 2-->
-
+    <!-- justice -->
     <section style="text-align: center; border: 2px solid blueviolet; padding: 5px;">
         <h1 style="color: blueviolet;">A equipe Justice está crescendo cada vez mais</h1>
 
@@ -30,6 +42,9 @@
             Apresentação da equipe
         </button>
     </section>
+<br>
+
+    <!-- freightfrenzy -->
     <section style="text-align: center; border: 2px solid #E81527; padding: 20px;">
         <h1 style="color: #E81527;">FREIGHT FRENZY</h1>
 
@@ -45,6 +60,9 @@
             Primeira Temporada
         </button>
     </section>
+<br>
+
+    <!-- powerplay -->
     <section style="text-align: center; border: 2px solid #e8e815; padding: 20px;">
         <h1 style="color: #e8e815;">POWER PLAY</h1>
 
@@ -60,5 +78,43 @@
             Melhor Temporada
         </button>
     </section>
+
+     <!-- galeria -->
+    <section class="slider">
+        <div class="slider-content">
+            <input type="radio" name="btn-radio" id="radio1" checked>
+            <input type="radio" name="btn-radio" id="radio2" >
+            <input type="radio" name="btn-radio" id="radio3" >
+            <input type="radio" name="btn-radio" id="radio4" >
+
+            <div class="slide-box first">
+                <img src="https://picsum.photos/id/10/800/400" alt="montanhas">
+            </div>
+            <div class="slide-box">
+                <img src="https://picsum.photos/id/20/800/400" alt="escrivaninha">
+            </div>
+            <div class="slide-box">
+                <img src="https://picsum.photos/id/30/800/400" alt="caneca">
+            </div>
+            <div class="slide-box">
+                <img src="https://picsum.photos/id/60/800/400" alt="mesa_organizada">
+            </div>
+
+            <div class="nav-auto">
+                <div class="auto-btn1"></div>
+                <div class="auto-btn2"></div>
+                <div class="auto-btn3"></div>
+                <div class="auto-btn4"></div>
+            </div>
+        </div>
+
+        <div class="nav-manual">
+            <label for="radio1" class="manual-btn"></label>
+            <label for="radio2" class="manual-btn"></label>
+            <label for="radio3" class="manual-btn"></label>
+            <label for="radio4" class="manual-btn"></label>
+        </div>
+    </section>
+ 
 </body>
 </html>
